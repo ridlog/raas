@@ -1,0 +1,25 @@
+grpo_config:
+  architecture_noise_scale: 0.03
+  cost_weight: 2.0
+  enable_grpo: true
+  max_sampling_rounds: 8
+  normalization_strategy: group_mean
+  success_threshold: 2
+run_args:
+  batch_size: 4
+  cost_weight: 3.0
+  dataset: MATH
+  exec_model_name: gpt-4o-mini
+  grpo_config: null
+  is_test: false
+  is_textgrad: false
+  lr: 0.01
+  max_sampling_rounds: 6
+  noise_scale: 0.05
+  opt_model_name: gpt-4o-mini
+  optimized_path: maas/ext/maas/scripts/optimized_grpo
+  round: 1
+  sample: 1
+  save_detailed_logs: false
+  success_threshold: 2
+  validate_config: false
